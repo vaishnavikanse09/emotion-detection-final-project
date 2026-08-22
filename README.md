@@ -1,4 +1,4 @@
-# Emotion Detection Application
+# Final Project: Emotion Detection Application
 
 An AI-based web application that detects emotions from text using the Watson NLP emotion detection service.
 
